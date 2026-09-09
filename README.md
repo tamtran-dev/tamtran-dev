@@ -6,7 +6,7 @@
 Full-Stack Developer with 10+ years of experience building scalable web applications and cloud-native serverless architectures on AWS. Skilled in React, Angular, Node.js, GraphQL, and the full AWS ecosystem, with experience across the entire SDLC from API design to automated testing and CI/CD. Passionate about clean architecture, performance optimization, and maintainable code.
 
 ## 🛠️ Skills & Technologies
-- **Languages:** JavaScript (ES2022+), TypeScript, Node.js, Python, Java, SQL
+- **Languages:** JavaScript (ES2022+), TypeScript, Node.js, Ruby on Rails, Python, Java, SQL
 - **Frontend:** React, Angular, Redux, HTML5, CSS3, jQuery, Highcharts
 - **Backend:** Node.js, Express, GraphQL / Apollo Server, AWS Lambda, Serverless Framework
 - **Cloud & DevOps:** Lambda, DynamoDB, S3, Aurora Serverless, RDS, API Gateway, EC2, Amplify, CloudWatch, CloudFormation, IAM, GitHub Actions, Jenkins
@@ -28,8 +28,9 @@ Full-Stack Developer with 10+ years of experience building scalable web applicat
 - Designed and delivered scalable RESTful APIs with Node.js and Express for React-based applications.
 - Collaborated with frontend teams on API contract definition and introduced caching and rate limiting to improve resilience.
 
-### Frontend Engineer | SundayGood Project (2017 – 2019)
+### Frontend Engineer and Backend Engineer | SundayGood Project (2017 – 2019)
 - Architected a customer-facing web application using React, Redux, and React Router with JWT-based authentication.
+- Implement REST APIs and maintainability, improve performance backend Services
 - Integrated REST APIs and improved performance through lazy loading and code splitting.
 
 ### Frontend Engineer | Onera Project (2014 – 2016)
